@@ -1,0 +1,5 @@
+{
+  "name": "SMK ALHADI - Sistem Poin Pelanggaran",
+  "description": "Sistem informasi poin pelanggaran siswa SMK ALHADI Bandung dengan integrasi WhatsApp Gateway dan manajemen sanksi.",
+  "requestFramePermissions": []
+}
